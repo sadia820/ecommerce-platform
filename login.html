@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Git Test Page</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .login-form {
+      text-align: left;
+    }
+
+    .login-form label {
+      display: block;
+      margin-top: 1rem;
+      margin-bottom: 0.3rem;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    .login-form input {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    .login-form button {
+      width: 100%;
+    }
+
+    .login-form .links {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .login-form a {
+      color: #0969da;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Test Login</h1>
+    <p>Dummy page for Git practice (it doesn't log you in).</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Sign in</h2>
+      <form class="login-form" action="#" onsubmit="event.preventDefault(); alert('Dummy form: nothing was sent.');">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="testuser">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="••••••••">
+
+        <button type="submit">Login Button</button>
+
+        <div class="links">
+          <a href="index.html">Back to home</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Test Repo</p>
+  </footer>
+</body>
+</html>
